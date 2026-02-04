@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School LMS - Learning Management System</title>
+    <meta name="description" content="Web-Based Learning Management System with Attendance and SMS Notifications">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- School Website (Public - Everyone can see) -->
+    <div id="school-website" class="page active">
+        <!-- School Website Header -->
+        <header class="school-header">
+            <div class="school-nav">
+                <div class="school-brand">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Demo International School</span>
+                </div>
+                <nav class="school-menu">
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#academics">Academics</a>
+                    <a href="#admissions">Admissions</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button class="btn btn-lms" onclick="showPage('login-page')">
+                    <i class="fas fa-sign-in-alt"></i> Login to LMS
+                </button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="school-hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Welcome to Demo International School</h1>
+                <p>Empowering Minds, Building Futures - Excellence in Education Since 1995</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg" onclick="showPage('login-page')">
+                        <i class="fas fa-laptop"></i> Access LMS Portal
+                    </button>
+                    <button class="btn btn-outline-white btn-lg">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="school-stats">
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <h3>500+</h3>
+                <p>Students</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h3>50+</h3>
+                <p>Teachers</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-trophy"></i>
+                <h3>30+</h3>
+                <p>Awards</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-book"></i>
+                <h3>100%</h3>
+                <p>Pass Rate</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="school-about" id="about">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Our School</h2>
+                    <p>Demo International School is a leading educational institution committed to providing quality
+                        education from Kindergarten through Grade 13. Our modern facilities and dedicated staff ensure
+                        every student reaches their full potential.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check-circle"></i> Modern Classrooms with Smart Boards</li>
+                        <li><i class="fas fa-check-circle"></i> Science & Computer Labs</li>
+                        <li><i class="fas fa-check-circle"></i> Digital Learning Management System</li>
+                        <li><i class="fas fa-check-circle"></i> Sports & Extracurricular Activities</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-school"></i>
+                        <span>School Building</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics Section -->
+        <section class="school-academics" id="academics">
+            <h2>Academic Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-child"></i></div>
+                    <h3>Primary Section</h3>
+                    <p>Grades 1-5: Building strong foundations</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-book-reader"></i></div>
+                    <h3>Middle Section</h3>
+                    <p>Grades 6-9: Developing critical thinking</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Senior Section</h3>
+                    <p>Grades 10-13: Preparing for the future</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Science Stream</h3>
+                    <p>Biology, Physics, Chemistry, Mathematics</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Commerce Stream</h3>
+                    <p>Accounting, Business, Economics</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Arts Stream</h3>
+                    <p>Languages, History, Political Science</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LMS Feature Section -->
+        <section class="lms-feature">
+            <div class="lms-content">
+                <div class="lms-text">
+                    <span class="lms-badge">Digital Learning</span>
+                    <h2>Our Learning Management System</h2>
+                    <p>Access your courses, view attendance, submit assignments, and stay connected with teachers - all
+                        in one place!</p>
+                    <ul class="lms-features">
+                        <li><i class="fas fa-laptop"></i> Online Courses & Lessons</li>
+                        <li><i class="fas fa-calendar-check"></i> Digital Attendance Tracking</li>
+                        <li><i class="fas fa-sms"></i> SMS Notifications to Parents</li>
+                        <li><i class="fas fa-chart-bar"></i> Grades & Progress Reports</li>
+                    </ul>
+                    <button class="btn btn-primary btn-lg" onclick="showPage('login-page')">
+                        <i class="fas fa-sign-in-alt"></i> Login to LMS
+                    </button>
+                </div>
+                <div class="lms-preview">
+                    <div class="preview-window">
+                        <div class="preview-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="preview-content">
+                            <div class="preview-sidebar"></div>
+                            <div class="preview-main">
+                                <div class="preview-card"></div>
+                                <div class="preview-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="school-contact" id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Address</h4>
+                    <p>123 School Road, Colombo 05<br>Sri Lanka</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h4>Phone</h4>
+                    <p>+94 11 234 5678<br>+94 77 123 4567</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>info@demointernational.lk<br>admissions@demointernational.lk</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Office Hours</h4>
+                    <p>Monday - Friday<br>8:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="school-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Demo International School</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#academics">Academics</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#" onclick="showPage('login-page')">LMS Login</a>
+                </div>
+                <p>&copy; 2026 Demo International School. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Login Page -->
+    <div id="login-page" class="page">
+        <div class="login-wrapper">
+            <div class="login-left">
+                <div class="login-branding">
+                    <div class="school-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h1>School LMS</h1>
+                    <p>Learning Management System</p>
+                </div>
+                <div class="login-features">
+                    <div class="feature-item">
+                        <i class="fas fa-book-open"></i>
+                        <span>Online Courses & Lessons</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Digital Attendance</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sms"></i>
+                        <span>SMS Notifications</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Grades & Reports</span>
+                    </div>
+                </div>
+            </div>
+            <div class="login-right">
+                <div class="login-card">
+                    <div class="login-header">
+                        <h2>Log in to your account</h2>
+                        <p>Access the learning platform</p>
+                    </div>
+                    <form class="login-form" onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label>Username</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="username" placeholder="Enter your username" value="admin">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="password" placeholder="Enter your password" value="demo123">
+                                <i class="fas fa-eye toggle-password" onclick="togglePassword(this)"></i>
+                            </div>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox-wrapper">
+                                <input type="checkbox" checked>
+                                <span>Remember username</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Log in
+                        </button>
+                    </form>
+                    <div class="login-help">
+                        <a href="#">Forgotten your username or password?</a>
+                    </div>
+                    <div class="demo-accounts">
+                        <h4>Demo Accounts</h4>
+                        <div class="demo-account-list">
+                            <button class="demo-btn" onclick="setDemoUser('admin', 'Admin')">
+                                <i class="fas fa-user-shield"></i> Admin
+                            </button>
+                            <button class="demo-btn" onclick="setDemoUser('teacher', 'Teacher')">
+                                <i class="fas fa-chalkboard-teacher"></i> Teacher
+                            </button>
+                            <button class="demo-btn" onclick="setDemoUser('student', 'Student')">
+                                <i class="fas fa-user-graduate"></i> Student
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="login-footer">
+                    <p>Powered by <strong>Moodle-based LMS</strong></p>
+                    <a href="#" onclick="showPage('school-website')"
+                        style="color: var(--secondary); margin-top: 10px; display: inline-block;">
+                        <i class="fas fa-arrow-left"></i> Back to School Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard (Moodle Style) -->
+    <div id="dashboard" class="page">
+        <!-- Top Navigation -->
+        <header class="moodle-header">
+            <div class="header-left">
+                <button class="sidebar-toggle" onclick="toggleSidebar()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="#" class="site-name" onclick="goToDashboard()">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>School LMS</span>
+                </a>
+            </div>
+            <div class="header-center">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search courses, users...">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="header-icon" title="Toggle messaging">
+                    <i class="fas fa-comment-dots"></i>
+                </button>
+                <button class="header-icon" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <div class="user-menu" onclick="toggleUserMenu()">
+                    <div class="user-avatar" id="user-avatar">AD</div>
+                    <span class="user-name-display" id="user-name-display">Admin User</span>
+                    <i class="fas fa-caret-down"></i>
+                    <div class="user-dropdown" id="user-dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#"><i class="fas fa-star"></i> Grades</a>
+                        <a href="#"><i class="fas fa-calendar"></i> Calendar</a>
+                        <a href="#"><i class="fas fa-cog"></i> Preferences</a>
+                        <hr>
+                        <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Log out</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="moodle-sidebar" id="sidebar">
+                <div class="sidebar-content">
+                    <ul class="nav-list">
+                        <li class="nav-item active" onclick="showSection('home')">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </li>
+                        <li class="nav-item" onclick="showSection('dashboard-content')">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </li>
+                        <li class="nav-item" onclick="showSection('my-courses')">
+                            <i class="fas fa-book"></i>
+                            <span>My courses</span>
+                        </li>
+                        <li class="nav-item admin-only" onclick="showSection('site-admin')">
+                            <i class="fas fa-cogs"></i>
+                            <span>Site administration</span>
+                        </li>
+                    </ul>
+
+                    <div class="nav-section">
+                        <h4>My courses</h4>
+                        <ul class="nav-list course-list">
+                            <li class="nav-item" onclick="showSection('course-math')">
+                                <i class="fas fa-calculator"></i>
+                                <span>Mathematics Grade 10</span>
+                            </li>
+                            <li class="nav-item" onclick="showSection('course-science')">
+                                <i class="fas fa-flask"></i>
+                                <span>Science Grade 10</span>
+                            </li>
+                            <li class="nav-item" onclick="showSection('course-english')">
+                                <i class="fas fa-language"></i>
+                                <span>English Grade 10</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="nav-section admin-only">
+                        <h4>Administration</h4>
+                        <ul class="nav-list">
+                            <li class="nav-item" onclick="showSection('users')">
+                                <i class="fas fa-users"></i>
+                                <span>Users</span>
+                            </li>
+                            <li class="nav-item" onclick="showSection('attendance')">
+                                <i class="fas fa-calendar-check"></i>
+                                <span>Attendance</span>
+                            </li>
+                            <li class="nav-item" onclick="showSection('sms')">
+                                <i class="fas fa-sms"></i>
+                                <span>SMS Notifications</span>
+                            </li>
+                            <li class="nav-item" onclick="showSection('reports')">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Reports</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="moodle-content">
+                <!-- Home Section -->
+                <section id="section-home" class="content-section active">
+                    <div class="breadcrumb">
+                        <a href="#">Home</a>
+                    </div>
+                    <div class="page-header">
+                        <h1>Welcome to School LMS</h1>
+                    </div>
+                    <div class="dashboard-grid">
+                        <div class="main-column">
+                            <!-- Course Overview -->
+                            <div class="block">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-book-open"></i> Course overview</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="course-cards">
+                                        <div class="course-card" onclick="showSection('course-math')">
+                                            <div class="course-image math">
+                                                <i class="fas fa-calculator"></i>
+                                            </div>
+                                            <div class="course-info">
+                                                <h4>Mathematics Grade 10</h4>
+                                                <p class="course-category">Grade 10 - Science Stream</p>
+                                                <div class="course-progress">
+                                                    <div class="progress-bar"><span style="width: 65%"></span></div>
+                                                    <span>65% complete</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="course-card" onclick="showSection('course-science')">
+                                            <div class="course-image science">
+                                                <i class="fas fa-flask"></i>
+                                            </div>
+                                            <div class="course-info">
+                                                <h4>Science Grade 10</h4>
+                                                <p class="course-category">Grade 10 - Science Stream</p>
+                                                <div class="course-progress">
+                                                    <div class="progress-bar"><span style="width: 45%"></span></div>
+                                                    <span>45% complete</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="course-card" onclick="showSection('course-english')">
+                                            <div class="course-image english">
+                                                <i class="fas fa-language"></i>
+                                            </div>
+                                            <div class="course-info">
+                                                <h4>English Grade 10</h4>
+                                                <p class="course-category">Grade 10 - All Streams</p>
+                                                <div class="course-progress">
+                                                    <div class="progress-bar"><span style="width: 80%"></span></div>
+                                                    <span>80% complete</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Activity -->
+                            <div class="block">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-clock"></i> Recent activity</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="activity-timeline">
+                                        <div class="timeline-item">
+                                            <div class="timeline-icon blue"><i class="fas fa-file-alt"></i></div>
+                                            <div class="timeline-content">
+                                                <p><strong>Assignment submitted:</strong> Math Homework Chapter 5</p>
+                                                <span class="timeline-time">Today, 10:30 AM</span>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-icon green"><i class="fas fa-check-circle"></i></div>
+                                            <div class="timeline-content">
+                                                <p><strong>Quiz completed:</strong> Science Quiz - Chapter 3</p>
+                                                <span class="timeline-time">Yesterday, 2:15 PM</span>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-icon orange"><i class="fas fa-calendar-check"></i>
+                                            </div>
+                                            <div class="timeline-content">
+                                                <p><strong>Attendance marked:</strong> Present in all classes</p>
+                                                <span class="timeline-time">Yesterday, 8:00 AM</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="side-column">
+                            <!-- Calendar -->
+                            <div class="block">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-calendar-alt"></i> Calendar</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="mini-calendar">
+                                        <div class="calendar-header">
+                                            <button><i class="fas fa-chevron-left"></i></button>
+                                            <span>February 2026</span>
+                                            <button><i class="fas fa-chevron-right"></i></button>
+                                        </div>
+                                        <div class="calendar-grid">
+                                            <div class="day-header">Su</div>
+                                            <div class="day-header">Mo</div>
+                                            <div class="day-header">Tu</div>
+                                            <div class="day-header">We</div>
+                                            <div class="day-header">Th</div>
+                                            <div class="day-header">Fr</div>
+                                            <div class="day-header">Sa</div>
+                                            <div class="day">1</div>
+                                            <div class="day">2</div>
+                                            <div class="day">3</div>
+                                            <div class="day today">4</div>
+                                            <div class="day event">5</div>
+                                            <div class="day">6</div>
+                                            <div class="day">7</div>
+                                            <div class="day">8</div>
+                                            <div class="day">9</div>
+                                            <div class="day event">10</div>
+                                            <div class="day">11</div>
+                                            <div class="day">12</div>
+                                            <div class="day">13</div>
+                                            <div class="day">14</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Upcoming Events -->
+                            <div class="block">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-list"></i> Upcoming events</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="event-list">
+                                        <div class="event-item">
+                                            <div class="event-date">
+                                                <span class="day">5</span>
+                                                <span class="month">Feb</span>
+                                            </div>
+                                            <div class="event-info">
+                                                <h5>Math Test - Chapter 5</h5>
+                                                <p>10:00 AM - Grade 10</p>
+                                            </div>
+                                        </div>
+                                        <div class="event-item">
+                                            <div class="event-date">
+                                                <span class="day">10</span>
+                                                <span class="month">Feb</span>
+                                            </div>
+                                            <div class="event-info">
+                                                <h5>Science Project Submission</h5>
+                                                <p>Due by 5:00 PM</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Online Users -->
+                            <div class="block admin-only">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-users"></i> Online users</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="online-users">
+                                        <div class="online-user">
+                                            <div class="user-avatar small">TC</div>
+                                            <span>Ms. Tanya (Teacher)</span>
+                                            <span class="status-dot online"></span>
+                                        </div>
+                                        <div class="online-user">
+                                            <div class="user-avatar small">JD</div>
+                                            <span>John Doe (Student)</span>
+                                            <span class="status-dot online"></span>
+                                        </div>
+                                        <div class="online-user">
+                                            <div class="user-avatar small">SK</div>
+                                            <span>Sarah Kumar (Student)</span>
+                                            <span class="status-dot online"></span>
+                                        </div>
+                                    </div>
+                                    <p class="online-count">12 online users</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Course Detail Section -->
+                <section id="section-course-math" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <a href="#">Courses</a>
+                        <span>/</span>
+                        <span>Mathematics Grade 10</span>
+                    </div>
+                    <div class="course-header-banner math">
+                        <div class="course-header-content">
+                            <h1>Mathematics Grade 10</h1>
+                            <p>Science Stream - Term 1, 2026</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-user"></i> Ms. Tanya Cruz</span>
+                                <span><i class="fas fa-users"></i> 32 Students</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-nav-tabs">
+                            <button class="tab-btn active">Course</button>
+                            <button class="tab-btn">Participants</button>
+                            <button class="tab-btn">Grades</button>
+                            <button class="tab-btn">Attendance</button>
+                        </div>
+
+                        <div class="course-sections">
+                            <div class="section-block">
+                                <div class="section-header">
+                                    <h3>Chapter 1: Algebra Fundamentals</h3>
+                                    <span class="section-status complete"><i class="fas fa-check"></i> Completed</span>
+                                </div>
+                                <div class="section-activities">
+                                    <div class="activity-item">
+                                        <i class="fas fa-file-pdf activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Algebra Notes.pdf</a>
+                                            <span>PDF Document</span>
+                                        </div>
+                                        <span class="activity-status done"><i class="fas fa-check-circle"></i></span>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-video activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Video Lesson: Introduction to Algebra</a>
+                                            <span>Video - 25 minutes</span>
+                                        </div>
+                                        <span class="activity-status done"><i class="fas fa-check-circle"></i></span>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-question-circle activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Quiz: Algebra Basics</a>
+                                            <span>Quiz - 15 questions</span>
+                                        </div>
+                                        <span class="activity-status done"><i class="fas fa-check-circle"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="section-block">
+                                <div class="section-header">
+                                    <h3>Chapter 2: Linear Equations</h3>
+                                    <span class="section-status in-progress"><i class="fas fa-spinner"></i> In
+                                        Progress</span>
+                                </div>
+                                <div class="section-activities">
+                                    <div class="activity-item">
+                                        <i class="fas fa-file-pdf activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Linear Equations Notes.pdf</a>
+                                            <span>PDF Document</span>
+                                        </div>
+                                        <span class="activity-status done"><i class="fas fa-check-circle"></i></span>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-video activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Video: Solving Linear Equations</a>
+                                            <span>Video - 30 minutes</span>
+                                        </div>
+                                        <span class="activity-status"><i class="fas fa-circle"></i></span>
+                                    </div>
+                                    <div class="activity-item">
+                                        <i class="fas fa-edit activity-icon"></i>
+                                        <div class="activity-info">
+                                            <a href="#">Assignment: Practice Problems</a>
+                                            <span>Due: Feb 10, 2026</span>
+                                        </div>
+                                        <span class="activity-status pending"><i class="fas fa-clock"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="section-block">
+                                <div class="section-header">
+                                    <h3>Chapter 3: Quadratic Equations</h3>
+                                    <span class="section-status locked"><i class="fas fa-lock"></i> Locked</span>
+                                </div>
+                                <div class="section-activities locked">
+                                    <p class="locked-message"><i class="fas fa-lock"></i> Complete Chapter 2 to unlock
+                                        this section</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Attendance Section -->
+                <section id="section-attendance" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <span>Attendance Management</span>
+                    </div>
+                    <div class="page-header">
+                        <h1><i class="fas fa-calendar-check"></i> Attendance Management</h1>
+                        <p>Mark and manage student attendance with automated parent notifications</p>
+                    </div>
+
+                    <div class="attendance-controls">
+                        <div class="control-group">
+                            <label>Select Class</label>
+                            <select class="form-select">
+                                <option>Grade 10 - A</option>
+                                <option>Grade 10 - B</option>
+                                <option>Grade 9 - A</option>
+                                <option>Grade 9 - B</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label>Date</label>
+                            <input type="date" class="form-input" value="2026-02-04">
+                        </div>
+                        <div class="control-group">
+                            <label>Session</label>
+                            <select class="form-select">
+                                <option>Morning</option>
+                                <option>Afternoon</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary" onclick="loadAttendance()">
+                            <i class="fas fa-search"></i> Load
+                        </button>
+                    </div>
+
+                    <div class="attendance-summary-cards">
+                        <div class="summary-card total">
+                            <div class="summary-icon"><i class="fas fa-users"></i></div>
+                            <div class="summary-info">
+                                <span class="summary-number">32</span>
+                                <span class="summary-label">Total Students</span>
+                            </div>
+                        </div>
+                        <div class="summary-card present">
+                            <div class="summary-icon"><i class="fas fa-check-circle"></i></div>
+                            <div class="summary-info">
+                                <span class="summary-number">28</span>
+                                <span class="summary-label">Present</span>
+                            </div>
+                        </div>
+                        <div class="summary-card absent">
+                            <div class="summary-icon"><i class="fas fa-times-circle"></i></div>
+                            <div class="summary-info">
+                                <span class="summary-number">3</span>
+                                <span class="summary-label">Absent</span>
+                            </div>
+                        </div>
+                        <div class="summary-card late">
+                            <div class="summary-icon"><i class="fas fa-clock"></i></div>
+                            <div class="summary-info">
+                                <span class="summary-number">1</span>
+                                <span class="summary-label">Late</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="block">
+                        <div class="block-header">
+                            <h3>Mark Attendance - Grade 10 A</h3>
+                            <div class="header-actions">
+                                <button class="btn btn-success btn-sm" onclick="markAllPresent()">
+                                    <i class="fas fa-check-double"></i> Mark All Present
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="saveAttendance()">
+                                    <i class="fas fa-save"></i> Save
+                                </button>
+                            </div>
+                        </div>
+                        <div class="block-content">
+                            <table class="data-table attendance-table">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Student Name</th>
+                                        <th>Roll No</th>
+                                        <th>Status</th>
+                                        <th>Time</th>
+                                        <th>Parent Phone</th>
+                                        <th>SMS</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td class="student-cell">
+                                            <div class="user-avatar small">JD</div>
+                                            <span>John Doe</span>
+                                        </td>
+                                        <td>10A-001</td>
+                                        <td>
+                                            <div class="attendance-status">
+                                                <button class="status-btn present active" title="Present">P</button>
+                                                <button class="status-btn absent" title="Absent">A</button>
+                                                <button class="status-btn late" title="Late">L</button>
+                                            </div>
+                                        </td>
+                                        <td>8:00 AM</td>
+                                        <td>+94 77 123 4567</td>
+                                        <td><span class="sms-status sent"><i class="fas fa-check"></i></span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td class="student-cell">
+                                            <div class="user-avatar small">SK</div>
+                                            <span>Sarah Kumar</span>
+                                        </td>
+                                        <td>10A-002</td>
+                                        <td>
+                                            <div class="attendance-status">
+                                                <button class="status-btn present active" title="Present">P</button>
+                                                <button class="status-btn absent" title="Absent">A</button>
+                                                <button class="status-btn late" title="Late">L</button>
+                                            </div>
+                                        </td>
+                                        <td>7:55 AM</td>
+                                        <td>+94 77 234 5678</td>
+                                        <td><span class="sms-status sent"><i class="fas fa-check"></i></span></td>
+                                    </tr>
+                                    <tr class="absent-row">
+                                        <td>3</td>
+                                        <td class="student-cell">
+                                            <div class="user-avatar small">MF</div>
+                                            <span>Mohamed Fazil</span>
+                                        </td>
+                                        <td>10A-003</td>
+                                        <td>
+                                            <div class="attendance-status">
+                                                <button class="status-btn present" title="Present">P</button>
+                                                <button class="status-btn absent active" title="Absent">A</button>
+                                                <button class="status-btn late" title="Late">L</button>
+                                            </div>
+                                        </td>
+                                        <td>-</td>
+                                        <td>+94 77 345 6789</td>
+                                        <td><span class="sms-status sent"><i class="fas fa-check"></i> Sent</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td class="student-cell">
+                                            <div class="user-avatar small">AP</div>
+                                            <span>Aisha Perera</span>
+                                        </td>
+                                        <td>10A-004</td>
+                                        <td>
+                                            <div class="attendance-status">
+                                                <button class="status-btn present" title="Present">P</button>
+                                                <button class="status-btn absent" title="Absent">A</button>
+                                                <button class="status-btn late active" title="Late">L</button>
+                                            </div>
+                                        </td>
+                                        <td>8:25 AM</td>
+                                        <td>+94 77 456 7890</td>
+                                        <td><span class="sms-status pending"><i class="fas fa-clock"></i></span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td class="student-cell">
+                                            <div class="user-avatar small">NS</div>
+                                            <span>Nimal Silva</span>
+                                        </td>
+                                        <td>10A-005</td>
+                                        <td>
+                                            <div class="attendance-status">
+                                                <button class="status-btn present active" title="Present">P</button>
+                                                <button class="status-btn absent" title="Absent">A</button>
+                                                <button class="status-btn late" title="Late">L</button>
+                                            </div>
+                                        </td>
+                                        <td>8:02 AM</td>
+                                        <td>+94 77 567 8901</td>
+                                        <td><span class="sms-status sent"><i class="fas fa-check"></i></span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="attendance-actions">
+                        <button class="btn btn-warning" onclick="sendSMSToAbsent()">
+                            <i class="fas fa-sms"></i> Send SMS to Absent Parents
+                        </button>
+                        <button class="btn btn-outline" onclick="exportAttendance()">
+                            <i class="fas fa-download"></i> Export Report
+                        </button>
+                    </div>
+                </section>
+
+                <!-- SMS Notifications Section -->
+                <section id="section-sms" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <span>SMS Notifications</span>
+                    </div>
+                    <div class="page-header">
+                        <h1><i class="fas fa-sms"></i> SMS Notifications</h1>
+                        <p>Send automated SMS notifications to parents via Dialog/Mobitel Gateway</p>
+                    </div>
+
+                    <div class="sms-dashboard">
+                        <div class="sms-stats">
+                            <div class="sms-stat-card">
+                                <i class="fas fa-paper-plane"></i>
+                                <div class="sms-stat-info">
+                                    <span class="sms-stat-number">1,245</span>
+                                    <span class="sms-stat-label">SMS Sent This Month</span>
+                                </div>
+                            </div>
+                            <div class="sms-stat-card">
+                                <i class="fas fa-check-circle"></i>
+                                <div class="sms-stat-info">
+                                    <span class="sms-stat-number">98.5%</span>
+                                    <span class="sms-stat-label">Delivery Rate</span>
+                                </div>
+                            </div>
+                            <div class="sms-stat-card">
+                                <i class="fas fa-coins"></i>
+                                <div class="sms-stat-info">
+                                    <span class="sms-stat-number">Rs. 2,490</span>
+                                    <span class="sms-stat-label">Cost This Month</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sms-composer">
+                            <div class="block">
+                                <div class="block-header">
+                                    <h3><i class="fas fa-envelope"></i> Compose Message</h3>
+                                </div>
+                                <div class="block-content">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>Message Type</label>
+                                            <select class="form-select">
+                                                <option>Attendance Alert</option>
+                                                <option>Fee Reminder</option>
+                                                <option>Event Notification</option>
+                                                <option>Emergency Alert</option>
+                                                <option>Custom Message</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Recipients</label>
+                                            <select class="form-select">
+                                                <option>All Parents</option>
+                                                <option>Absent Students' Parents</option>
+                                                <option>Grade 10 Parents</option>
+                                                <option>Grade 9 Parents</option>
+                                                <option>Individual</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Message Preview</label>
+                                        <div class="sms-preview">
+                                            <p>Dear Parent,</p>
+                                            <p>This is to inform you that your child <strong>[Student Name]</strong> was
+                                                marked <strong>Absent</strong> today (04 Feb 2026).</p>
+                                            <p>Please contact the school if needed.</p>
+                                            <p>- School LMS</p>
+                                        </div>
+                                        <div class="char-count">Characters: 156/160 (1 SMS)</div>
+                                    </div>
+                                    <div class="form-actions">
+                                        <button class="btn btn-outline">Preview</button>
+                                        <button class="btn btn-primary">
+                                            <i class="fas fa-paper-plane"></i> Send SMS (3 recipients)
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="block">
+                            <div class="block-header">
+                                <h3><i class="fas fa-history"></i> Recent SMS History</h3>
+                            </div>
+                            <div class="block-content">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Date/Time</th>
+                                            <th>Type</th>
+                                            <th>Recipient</th>
+                                            <th>Message</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>04 Feb, 9:15 AM</td>
+                                            <td><span class="badge badge-orange">Attendance</span></td>
+                                            <td>+94 77 345 6789</td>
+                                            <td>Your child Mohamed Fazil was marked absent...</td>
+                                            <td><span class="status-badge success"><i class="fas fa-check"></i>
+                                                    Delivered</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>03 Feb, 8:30 AM</td>
+                                            <td><span class="badge badge-blue">Reminder</span></td>
+                                            <td>All Grade 10</td>
+                                            <td>Reminder: Math test tomorrow at 10:00 AM</td>
+                                            <td><span class="status-badge success"><i class="fas fa-check"></i>
+                                                    Delivered</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>02 Feb, 2:00 PM</td>
+                                            <td><span class="badge badge-green">Event</span></td>
+                                            <td>All Parents</td>
+                                            <td>Parent-Teacher meeting on Feb 15, 2026...</td>
+                                            <td><span class="status-badge success"><i class="fas fa-check"></i>
+                                                    Delivered</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Users Section -->
+                <section id="section-users" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <span>Users Management</span>
+                    </div>
+                    <div class="page-header">
+                        <h1><i class="fas fa-users"></i> Users Management</h1>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-user-plus"></i> Add New User
+                        </button>
+                    </div>
+
+                    <div class="user-stats">
+                        <div class="user-stat-card">
+                            <div class="user-stat-icon admin"><i class="fas fa-user-shield"></i></div>
+                            <div class="user-stat-info">
+                                <span class="user-stat-number">5</span>
+                                <span class="user-stat-label">Administrators</span>
+                            </div>
+                        </div>
+                        <div class="user-stat-card">
+                            <div class="user-stat-icon teacher"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div class="user-stat-info">
+                                <span class="user-stat-number">48</span>
+                                <span class="user-stat-label">Teachers</span>
+                            </div>
+                        </div>
+                        <div class="user-stat-card">
+                            <div class="user-stat-icon student"><i class="fas fa-user-graduate"></i></div>
+                            <div class="user-stat-info">
+                                <span class="user-stat-number">524</span>
+                                <span class="user-stat-label">Students</span>
+                            </div>
+                        </div>
+                        <div class="user-stat-card">
+                            <div class="user-stat-icon parent"><i class="fas fa-user-friends"></i></div>
+                            <div class="user-stat-info">
+                                <span class="user-stat-number">312</span>
+                                <span class="user-stat-label">Parents</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="block">
+                        <div class="block-header">
+                            <h3>All Users</h3>
+                            <div class="header-search">
+                                <input type="text" placeholder="Search users...">
+                                <select class="form-select">
+                                    <option>All Roles</option>
+                                    <option>Admin</option>
+                                    <option>Teacher</option>
+                                    <option>Student</option>
+                                    <option>Parent</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="block-content">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>User</th>
+                                        <th>Email</th>
+                                        <th>Role</th>
+                                        <th>Last Access</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="user-cell">
+                                            <div class="user-avatar small">AD</div>
+                                            <span>Admin User</span>
+                                        </td>
+                                        <td>admin@school.lk</td>
+                                        <td><span class="role-badge admin">Admin</span></td>
+                                        <td>Just now</td>
+                                        <td><span class="status-dot online"></span> Online</td>
+                                        <td class="actions">
+                                            <button class="action-btn" title="Edit"><i class="fas fa-edit"></i></button>
+                                            <button class="action-btn" title="View"><i class="fas fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="user-cell">
+                                            <div class="user-avatar small teacher">TC</div>
+                                            <span>Ms. Tanya Cruz</span>
+                                        </td>
+                                        <td>tanya@school.lk</td>
+                                        <td><span class="role-badge teacher">Teacher</span></td>
+                                        <td>10 mins ago</td>
+                                        <td><span class="status-dot online"></span> Online</td>
+                                        <td class="actions">
+                                            <button class="action-btn" title="Edit"><i class="fas fa-edit"></i></button>
+                                            <button class="action-btn" title="View"><i class="fas fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="user-cell">
+                                            <div class="user-avatar small student">JD</div>
+                                            <span>John Doe</span>
+                                        </td>
+                                        <td>john.doe@school.lk</td>
+                                        <td><span class="role-badge student">Student</span></td>
+                                        <td>1 hour ago</td>
+                                        <td><span class="status-dot offline"></span> Offline</td>
+                                        <td class="actions">
+                                            <button class="action-btn" title="Edit"><i class="fas fa-edit"></i></button>
+                                            <button class="action-btn" title="View"><i class="fas fa-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Site Admin Section -->
+                <section id="section-site-admin" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <span>Site Administration</span>
+                    </div>
+                    <div class="page-header">
+                        <h1><i class="fas fa-cogs"></i> Site Administration</h1>
+                    </div>
+
+                    <div class="admin-grid">
+                        <div class="admin-card" onclick="showSection('users')">
+                            <div class="admin-icon"><i class="fas fa-users-cog"></i></div>
+                            <h4>Users</h4>
+                            <p>Manage users, roles, permissions</p>
+                        </div>
+                        <div class="admin-card">
+                            <div class="admin-icon"><i class="fas fa-book"></i></div>
+                            <h4>Courses</h4>
+                            <p>Manage courses and categories</p>
+                        </div>
+                        <div class="admin-card">
+                            <div class="admin-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h4>Grades</h4>
+                            <p>Grade settings and scales</p>
+                        </div>
+                        <div class="admin-card" onclick="showSection('attendance')">
+                            <div class="admin-icon"><i class="fas fa-calendar-check"></i></div>
+                            <h4>Attendance</h4>
+                            <p>Attendance settings and reports</p>
+                        </div>
+                        <div class="admin-card" onclick="showSection('sms')">
+                            <div class="admin-icon"><i class="fas fa-sms"></i></div>
+                            <h4>SMS Gateway</h4>
+                            <p>Configure SMS notifications</p>
+                        </div>
+                        <div class="admin-card">
+                            <div class="admin-icon"><i class="fas fa-plug"></i></div>
+                            <h4>Plugins</h4>
+                            <p>Manage installed plugins</p>
+                        </div>
+                        <div class="admin-card">
+                            <div class="admin-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h4>Security</h4>
+                            <p>Security settings and policies</p>
+                        </div>
+                        <div class="admin-card">
+                            <div class="admin-icon"><i class="fas fa-database"></i></div>
+                            <h4>Backup</h4>
+                            <p>Backup and restore</p>
+                        </div>
+                        <div class="admin-card" onclick="showSection('reports')">
+                            <div class="admin-icon"><i class="fas fa-chart-line"></i></div>
+                            <h4>Reports</h4>
+                            <p>System reports and logs</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Reports Section -->
+                <section id="section-reports" class="content-section">
+                    <div class="breadcrumb">
+                        <a href="#" onclick="showSection('home')">Home</a>
+                        <span>/</span>
+                        <span>Reports</span>
+                    </div>
+                    <div class="page-header">
+                        <h1><i class="fas fa-chart-bar"></i> Reports & Analytics</h1>
+                    </div>
+
+                    <div class="reports-grid">
+                        <div class="report-card">
+                            <div class="report-header">
+                                <h4>Attendance Overview</h4>
+                                <select class="form-select">
+                                    <option>This Week</option>
+                                    <option>This Month</option>
+                                    <option>This Term</option>
+                                </select>
+                            </div>
+                            <div class="report-chart">
+                                <div class="bar-chart">
+                                    <div class="bar" style="--h: 92%"><span>Mon</span><span class="val">92%</span></div>
+                                    <div class="bar" style="--h: 88%"><span>Tue</span><span class="val">88%</span></div>
+                                    <div class="bar" style="--h: 95%"><span>Wed</span><span class="val">95%</span></div>
+                                    <div class="bar" style="--h: 91%"><span>Thu</span><span class="val">91%</span></div>
+                                    <div class="bar" style="--h: 85%"><span>Fri</span><span class="val">85%</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="report-card">
+                            <div class="report-header">
+                                <h4>Course Completion</h4>
+                            </div>
+                            <div class="completion-list">
+                                <div class="completion-item">
+                                    <span class="course-name">Mathematics Grade 10</span>
+                                    <div class="completion-bar">
+                                        <div class="fill" style="width: 75%"></div>
+                                    </div>
+                                    <span class="completion-percent">75%</span>
+                                </div>
+                                <div class="completion-item">
+                                    <span class="course-name">Science Grade 10</span>
+                                    <div class="completion-bar">
+                                        <div class="fill" style="width: 62%"></div>
+                                    </div>
+                                    <span class="completion-percent">62%</span>
+                                </div>
+                                <div class="completion-item">
+                                    <span class="course-name">English Grade 10</span>
+                                    <div class="completion-bar">
+                                        <div class="fill" style="width: 88%"></div>
+                                    </div>
+                                    <span class="completion-percent">88%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="report-card full-width">
+                            <div class="report-header">
+                                <h4>System Overview</h4>
+                            </div>
+                            <div class="system-stats">
+                                <div class="sys-stat">
+                                    <span class="sys-number">524</span>
+                                    <span class="sys-label">Total Students</span>
+                                </div>
+                                <div class="sys-stat">
+                                    <span class="sys-number">48</span>
+                                    <span class="sys-label">Teachers</span>
+                                </div>
+                                <div class="sys-stat">
+                                    <span class="sys-number">32</span>
+                                    <span class="sys-label">Active Courses</span>
+                                </div>
+                                <div class="sys-stat">
+                                    <span class="sys-number">94%</span>
+                                    <span class="sys-label">Avg Attendance</span>
+                                </div>
+                                <div class="sys-stat">
+                                    <span class="sys-number">1,245</span>
+                                    <span class="sys-label">SMS Sent</span>
+                                </div>
+                                <div class="sys-stat">
+                                    <span class="sys-number">12</span>
+                                    <span class="sys-label">Online Now</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
